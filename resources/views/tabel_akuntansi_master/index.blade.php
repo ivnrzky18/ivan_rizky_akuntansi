@@ -9,7 +9,7 @@
         <div class="card-body table-responsive">
             <table class="table table-bordered table-striped">
                 <thead class="table-dark">
-                    <tr>
+                    <tr> 
                         <th>ID Perkiraan</th>
                         <th>Nomor</th>
                         <th>Nama</th>

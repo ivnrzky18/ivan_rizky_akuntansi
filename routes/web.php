@@ -9,6 +9,7 @@ use App\Http\Controllers\TabelAkuntansiHistoryBackupController;
 use App\Http\Controllers\TabelAkuntansiJurnalKeluarController;
 use App\Http\Controllers\TabelAkuntansiJurnalMasukController;
 use App\Http\Controllers\TabelAkuntansiMasterController;
+use App\Http\Controllers\DashboardController;
 
 Route::get('/', function () {
     return view('welcome');
@@ -22,3 +23,4 @@ Route::resource('TabelAkuntansiHistoryBackup', TabelAkuntansiHistoryBackupContro
 Route::resource('TabelAkuntansiJurnalKeluar', TabelAkuntansiJurnalKeluarController::class);
 Route::resource('TabelAkuntansiJurnalMasuk', TabelAkuntansiJurnalMasukController::class);
 Route::resource('TabelAkuntansiMaster', TabelAkuntansiMasterController::class);
+Route::resource('dashboard', DashboardController::class);
